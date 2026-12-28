@@ -52,7 +52,7 @@ All 16 settings declared in `plugin.json`:
 12. `confirmDelete` — Two-step delete confirmation
 13. `notifySound` — Play sound on notifications
 14. `overdue` — Overdue repeat interval (`off` / `1` / `6` / `24` hours)
-15. `popupTheme` — UI theme (`auto` / `dark` / `light`; `auto` inverts the host wallpaper tone for high contrast)
+15. `popupTheme` — Popup glass tint (`auto` / `dark` / `light`)
 16. `doneSort` — Completed task position & order (`keep` / `bottom` / `bottomRecent` / `bottomOldest`)
 
 ## Data / 数据
@@ -62,7 +62,11 @@ All 16 settings declared in `plugin.json`:
 
 ## Changelog / 更新日志
 
-- **1.0.1**: Move card color picker to an inline morphing colour-wheel capsule (removed from the **⋯** menu) with damped wheel scrolling; preserve menu scroll position and update options in place without re-animating; compact popover width by type and adaptive textarea height; add automatic marquee scrolling for long task titles; add state-specific toolbar icons and narrow-width icon/tag-dot mode; align default tag dot in popup menu; fix popup tag dot colours; add clear tag hover feedback and remove scale hover flicker; invert auto UI theme tone against host wallpaper for high contrast and strengthen dark card contrast.
+### 1.1.0 (Pending PecoFence-plugins 0.6.0 docs)
+- **Occlusion pause (`occluded`)**: pauses `::after` breathing glows and title marquee animations and skips the 3-second theme check while covered by another maximised/full-screen window; reminders keep running and theme resyncs immediately when uncovered.
+- **File-backed image preview (`pf.data.readBytes`)**: loads saved `file:` images (up to 20 MB via `pf.drop.save`) as thumbnails and lightbox previews using cached Object URLs (revoked automatically when unreferenced).
+- **Reveal in File Explorer (`pf.data.reveal`)**: adds a one-click reveal button on `file:` image attachments and a `settingsAction` handler for `revealData`.
+- **i18n**: updated attachment strings to remove the outdated ">1 MB no preview" message.
 
 ## 中文说明
 
